@@ -1,7 +1,7 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 
-### 1.0.0 ###
+### 1.0.0 (April 6, 2016) ###
 * Method `matchName` has been renamed to `getNameSimilarity` along with its
   corresponding request and response data model classes, from `NameMatching` to
   `NameSimilarity`
@@ -32,7 +32,7 @@ These changes should not require modifications to your bindings calls,
 but represent major internal changes, often correlating to Rosette API
 functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
 
-### 1.0.0 ###
+### 1.0.0 (April 6th, 2016) ###
 * The `unit`, `contentType`, and `contentBytes` input parameters have been
   removed. Base64-encoded input should be sent in as an `InputStream` without
   any encoding.
