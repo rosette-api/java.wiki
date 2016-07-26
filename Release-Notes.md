@@ -15,7 +15,7 @@ These are modifications since the previous release that require changes in your 
 * Method `getMorphology` only accepts parameters Morphological Feature and the input text, URL, or InputStream and content type
 * Method `getNameSimilarity` accepts two names instead of NameSimilarityRequest
 * Method `getLinkedEntities` is deprecated. `getEntities` now returns QID along with entity results.
-* `Request` is now parent to all request classes. `Categories`, `Entities`, `Language`, `Morphology`, `Relationships`, and Sentiment have been consolidated into `DocumentRequest`.
+* `Request` is now parent to all request classes. `Categories`, `Entities`, `Language`, `Morphology`, `Relationships`, and `Sentiment` have been consolidated into `DocumentRequest`.
 
 ### 1.1.0 (May 3, 2016) ###
 * `genre` added to `Request`. Setting `genre="social-media"` will return analyses from components optimized for tweet-length text.
