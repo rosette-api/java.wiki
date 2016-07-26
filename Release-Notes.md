@@ -1,6 +1,21 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 
+### 1.2.7 ###
+* `RosetteAPI` class constructors have been deprecated. API objects can be instantiated with `Builder` class.
+* Parameters `genre`, `language`, `options`, and `httpClient` are linked to the API object and apply to all calls made with the object.
+* The following methods now only have input text, URL, or a stream and content type passed as a parameter:
+  * `getLanguage`
+  * `getEntities`
+  * `getCategories`
+  * `getRelationships`
+  * `getSentiment`
+  * `getTokens`
+  * `getSentences`
+* Method `getMorphology` only accepts parameters Morphological Feature and the input text, URL, or InputStream and content type
+* Method `getNameSimilarity` accepts two names instead of NameSimilarityRequest
+* Method `getLinkedEntities` is deprecated. `getEntities` now returns QID along with entity results.
+
 ### 1.0.0 (April 6, 2016) ###
 * Method `matchName` has been renamed to `getNameSimilarity` along with its
   corresponding request and response data model classes, from `NameMatching` to
