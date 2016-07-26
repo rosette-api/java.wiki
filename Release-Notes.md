@@ -14,7 +14,7 @@ These are modifications since the previous release that require changes in your 
   * `getSentences`
 * Method `getMorphology` only accepts parameters Morphological Feature and the input text, URL, or InputStream and content type
 * Method `getNameSimilarity` accepts two names instead of NameSimilarityRequest
-* Method `getLinkedEntities` is deprecated. `getEntities` now returns QID along with entity results.
+* Unified /entities endpoint. `getLinkedEntities` method has been deprecated. `getEntities` now by default returns linked entities with the option to disable this feature through a `EntitiesOptions` object
 * `Request` is now parent to all request classes. `Categories`, `Entities`, `Language`, `Morphology`, `Relationships`, and `Sentiment` have been consolidated into `DocumentRequest`.
 
 ### 1.1.0 (May 3, 2016) ###
