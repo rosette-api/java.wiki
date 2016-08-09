@@ -45,6 +45,9 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
 
+### 1.2.8 ###
+* `RosetteAPI`'s maximum concurrent connections set by pinging the server at initialization time.
+
 ### 1.1.0 (May 3, 2016) ###
 * The `X-RosetteAPI-Request-Id` and `X-RosetteAPI-ProcessedLanguage` values have been added as response headers.
 
