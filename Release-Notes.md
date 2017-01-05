@@ -45,6 +45,11 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
 
+### 1.5.6 ###
+* Fixed null pointer error when using the builder with no url() step.  Now defaults to https://api.rosette.com/rest/v1
+* Modified sentiment example to use UTF-8 instead US-ASCII
+* Example pom updated to remove sl4j log warnings
+
 ### 1.2.8 ###
 * `RosetteAPI`'s maximum concurrent connections set by pinging the server at initialization time.
 
