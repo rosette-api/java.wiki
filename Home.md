@@ -1,4 +1,4 @@
-## Java Client Binding for the Rosette API
+## Rosette API Client Library for Java
 Welcome! This is the repo for the Java client binding for the [Rosette API](https://developer.rosette.com/). Our goal is to make it as easy as possible for Java developers to take advantage of the text analytics capabilities of the Rosette API.
 
 ## Questions?
