@@ -1,5 +1,8 @@
-## Critical Changes ##
-These are modifications since the previous release that require changes in your calls to the binding.
+## API Changes ##
+These are modifications since the previous release that may require changes in your calls to the binding.
+
+### 1.10.0 ###
+* `EntitiesOptions` class now includes a String `modelType` parameter.
 
 ### 1.2.7 ###
 * `RosetteAPI` class constructors have been deprecated. API objects can be instantiated with `Builder` class.
@@ -44,6 +47,9 @@ These are modifications since the previous release that require changes in your 
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
+
+### 1.10.0 ###
+* Updates to jackson
 
 ### 1.9.0 ###
 * Multilingual language identification example
