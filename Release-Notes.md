@@ -3,7 +3,6 @@ These are modifications since the previous release that may require changes in y
 
 ### 1.10.1 (June 1, 2018)
 * Expose `/morphology` model type option
-* Make enum deserializer case insensitive
 
 ### 1.10.0 (April 17, 2018)
 * `EntitiesOptions` class now includes a String `modelType` parameter.
