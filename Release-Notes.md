@@ -1,10 +1,14 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
 
-### 1.10.0 ###
+### 1.10.1 ### (June 1, 2018)
+* Expose `/morphology` model type option
+* Make enum deserializer case insensitive
+
+### 1.10.0 ### (April 17, 2018)
 * `EntitiesOptions` class now includes a String `modelType` parameter.
 
-### 1.2.7 ###
+### 1.2.7 ### (July 21, 2016)
 * `RosetteAPI` class constructors have been deprecated. API objects can be instantiated with `Builder` class.
 * Parameters `genre`, `language`, `options`, and `httpClient` are linked to the API object and apply to all calls made with the object.
 * The following methods now only have input text, URL, or a stream and content type passed as a parameter:
@@ -48,19 +52,19 @@ These are modifications since the previous release that may require changes in y
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
 
-### 1.10.0 ###
+### 1.10.0 ### (April 17, 2018)
 * Updates to jackson
 
-### 1.9.0 ###
+### 1.9.0 ### (January 22, 2018)
 * Multilingual language identification example
 * User Agent includes runtime version
 
-### 1.5.6 ###
+### 1.5.6 ### (January 5, 2017)
 * Fixed null pointer error when using the builder with no url() step.  Now defaults to https://api.rosette.com/rest/v1
 * Modified sentiment example to use UTF-8 instead US-ASCII
 * Example pom updated to remove sl4j log warnings
 
-### 1.2.8 ###
+### 1.2.8 ### (August 8, 2016)
 * `RosetteAPI`'s maximum concurrent connections set by pinging the server at initialization time.
 
 ### 1.1.0 (May 3, 2016) ###
