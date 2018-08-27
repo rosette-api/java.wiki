@@ -14,7 +14,7 @@ These are modifications since the previous release that may require changes in y
 
 #### Text Embedding
 * There is a new `TextEmbeddingOptions` class, which allows users to request per-token embeddings from the `/text-embedding` endpoint. This can be enabled by setting `perToken` to `true`.
-* The `TextEmbeddingResponse` class' `embedding` field has been renamed to `documentEmbedding`. Additionally, two fields, `tokens` and `tokenEmbeddings`, have been added to the class in order to reflect the `/text-embedding` endpoint's new support for per-token embeddings.
+* The `TextEmbeddingResponse` class `embedding` field has been renamed to `documentEmbedding`. Additionally, two fields, `tokens` and `tokenEmbeddings`, have been added to the class in order to reflect the `/text-embedding` endpoint's new support for per-token embeddings.
 
 #### Entity Extraction and Linking
 * There’s a new option in `EntitiesOptions`, `includeDBpediaType` (off by default), that, when enabled, returns both the new DBpedia entity types as well as the extended range of possible macro entity types. See the Rosette Cloud/Enterprise release notes for additional information. 
