@@ -1,6 +1,11 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.12.0 (December 12, 2018)
+* removed java 7 compatibility
+* added morpho option for disambiguator
+* removed dependency on guava
+
 ### 1.11.0 (August 27, 2018)
 #### For all endpoints (excluding Name Similarity, Name Translation, Name Deduplication, info, and ping) 
 * Added a method to get supported languages per endpoint: `HttpRosetteAPI.getSupportedLanguages(String endpoint)`. This method will return a `SupportedLanguageResponse` containing information about the supported languages and scripts.
