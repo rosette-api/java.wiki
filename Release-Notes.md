@@ -1,6 +1,12 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.12.1 ### (February 4, 2019)
+* New Similar Terms endpoint `/semantics/similar` 
+* New Similar Terms example
+* `/text-embedding` endpoint changed to `/semantics/vector`
+* `/text-embedding` example changed to `/semantics/vector` example
+
 ### 1.12.0 (December 12, 2018)
 * removed java 7 compatibility
 * added morpho option for disambiguator
