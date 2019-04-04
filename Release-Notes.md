@@ -1,6 +1,9 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.13.0 (April 2, 2019)
+* added `PERCEPTRON` to `DisambiguatorType`
+
 ### 1.12.1 (February 5, 2019)
 * New Similar Terms endpoint `/semantics/similar` 
 * New Similar Terms example
