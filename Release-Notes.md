@@ -1,6 +1,9 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### TBD 
+* New Address Similarity endpoint `/address-similarity`
+
 ### 1.14.0 (August 27, 2019)
 * added new `includePermID` option for `/entities` and associated response field, `permId`.
 * added new `includeDBpediaTypes` option for `/entities` and associated response field, `dbpediaTypes`.
