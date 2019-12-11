@@ -1,6 +1,9 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.15.0 (TBD) 
+* Custom Regex entry support (On-Prem only)
+
 ### 1.14.3 (October 17, 2019)
 * New Address Similarity endpoint `/address-similarity`
 
