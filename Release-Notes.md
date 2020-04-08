@@ -1,6 +1,9 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.16.0 
+* Added a boolean field `licensed` to the `SupportedLanguagePair` class where true indicates that you are licensed for the particular language. See `HttpRosetteAPI.getSupportedLanguages` and `SupportedLanguagesResponse`
+
 ### 1.15.0 (TBD) 
 * Custom Regex entry support (On-Prem only)
 
