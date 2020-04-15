@@ -4,7 +4,7 @@ These are modifications since the previous release that may require changes in y
 ### 1.16.0 (April 8, 2020)
 * Added a boolean field `licensed` to the `SupportedLanguagePair` class where true indicates that you are licensed for the particular language. See `HttpRosetteAPI.getSupportedLanguages` and `SupportedLanguagesResponse`
 
-### 1.15.0 (TBD) 
+### 1.15.0 (December 11, 2019) 
 * Custom Regex entry support (On-Prem only)
 
 ### 1.14.3 (October 17, 2019)
