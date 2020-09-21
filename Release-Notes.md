@@ -1,6 +1,11 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.17.2 (September 21, 2020)
+* Parameters option for `/address-similarity` and `/name-similarity`
+* RTS decoder option for `/entities`
+* Case Sensitivity option for `/entities`
+
 ### 1.16.1 (June 16, 2020)
 * Support unfielded addresses and update address example for /address-similarity
 
