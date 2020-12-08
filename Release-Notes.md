@@ -1,6 +1,9 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.18.0 (8 December, 2020)
+* Response payload on calls to `/info` now include `licenseExpiration` string.  Requires minimum Server version of 1.18.0.
+
 ### 1.17.2 (September 21, 2020)
 * Parameters option for `/address-similarity` and `/name-similarity`
 * RTS decoder option for `/entities`
