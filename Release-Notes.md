@@ -1,6 +1,13 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.19.1 (4 June 2021)
+* `enableStructuredRegion` property for `/entities`.  Default value is `false`.
+* Add support for `/events` endpoint.
+* Add `workspaceId` option for `/events`
+* Upgrade to version 2.7.2 of Annotated Data Model.
+* Upgrade to version 4.5.13 of Apache HTTP Components.
+
 ### 1.18.0 (8 December, 2020)
 * Response payload on calls to `/info` now include `licenseExpiration` string.  Requires minimum Server version of 1.18.0.
 
