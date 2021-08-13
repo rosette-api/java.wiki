@@ -1,6 +1,11 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.19.3 (13 August 2021)
+* Make `/events` `workspaceId` non-nullable.
+* Add a `structuredRegionProcessingType` flag.
+* Add a "Generic Response" to the API model.
+
 ### 1.19.1 (4 June 2021)
 * `enableStructuredRegion` property for `/entities`.  Default value is `false`.
 * Add support for `/events` endpoint.
