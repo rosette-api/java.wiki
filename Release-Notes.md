@@ -1,6 +1,12 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.20.0 (20 December 2021)
+* `/events` support the `plan` option.
+* `/events` options validation removed.
+* In `PoolingHttpClientConnectionManager` override the default value of `DefaultMaxPerRoute` and set it to the connection concurrency.
+* Use new open source parent to deploy to new OSS server.
+
 ### 1.19.3 (13 August 2021)
 * Make `/events` `workspaceId` non-nullable.
 * Add a `structuredRegionProcessingType` flag.
