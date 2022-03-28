@@ -1,6 +1,9 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.21.0 (28 March 2022)
+* Added DNN model type to `/morphology` endpoints.
+
 ### 1.20.0 (20 December 2021)
 * `/events` support the `plan` option.
 * `/events` options validation removed.
