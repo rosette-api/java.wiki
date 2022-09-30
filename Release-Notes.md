@@ -1,6 +1,10 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.23.0 (30 September 2022)
+* Added `linkMentionMode` request option for `/entities`
+* Compiled with Java 17, targeting Java 11.
+
 ### 1.21.0 (28 March 2022)
 * Added DNN model type to `/morphology` endpoints.
 
