@@ -1,6 +1,10 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.24.0 (30 December 2022)
+* Removed `genre` field for `/entities`
+* Compiled with Java 17, targeting Java 11.
+
 ### 1.23.0 (30 September 2022)
 * Added `linkMentionMode` request option for `/entities`
 * Compiled with Java 17, targeting Java 11.
