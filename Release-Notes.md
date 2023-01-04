@@ -1,6 +1,14 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+
+### TBD
+* Removed the `Address` class.
+* Removed `numCategories` in `CategoriesOptions`
+* Removed `dbpediaType` in `Entity`
+* Removed `includeDBpediaType` in `EntitiesOptions`
+
+
 ### 1.24.0 (30 December 2022)
 * Marking the `genre` field for `/entities` as deprecated
 * Adding `regexCurrencySplit` option
