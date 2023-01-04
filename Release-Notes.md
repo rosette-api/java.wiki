@@ -3,10 +3,11 @@ These are modifications since the previous release that may require changes in y
 
 
 ### TBD
+* Removed all instances of `genre` in JSON structures.
 * Removed the `Address` class.
-* Removed `numCategories` in `CategoriesOptions`
-* Removed `dbpediaType` in `Entity`
-* Removed `includeDBpediaType` in `EntitiesOptions`
+* Removed `numCategories` in `CategoriesOptions`.
+* Removed `dbpediaType` in `Entity`.
+* Removed `includeDBpediaType` in `EntitiesOptions`.
 
 
 ### 1.24.0 (30 December 2022)
