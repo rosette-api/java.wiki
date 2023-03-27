@@ -2,7 +2,7 @@
 These are modifications since the previous release that may require changes in your calls to the binding.
 
 
-### TBD
+### 1.25.0 (27 March 2023)
 * Removed all instances of `genre` in JSON structures.
 * Removed the `Address` class.
 * Removed `numCategories` in `CategoriesOptions`.
