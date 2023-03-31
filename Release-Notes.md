@@ -1,6 +1,10 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.25.1 (31 March 2023)
+* Restore `genre` but ignore it.
+* Restore `numCategories` in `CategoriesOptions`.
+
 
 ### 1.25.0 (27 March 2023)
 * Removed all instances of `genre` in JSON structures.
