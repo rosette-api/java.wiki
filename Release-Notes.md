@@ -1,6 +1,10 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.26.0 (11 July 2023)
+* Upgrade to Open Source Parent Pom 15.0.0
+* The Semantics endpoints have a new option called `embeddingsMode` to select which model you want to use.  See the [release notes](https://support.rosette.com/hc/en-us/articles/360052674972-Rosette-Server-Release-Notes) for 1.26.0 for a more thorough description of the change.
+
 ### 1.25.1 (31 March 2023)
 * Restore `genre` but ignore it.
 * Restore `numCategories` in `CategoriesOptions`.
