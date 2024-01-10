@@ -1,6 +1,11 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.28.0 (10 January 2024)
+* Add thread pool for supporting concurrent requests.  Includes an example to demonstrate usage.  (RCB-597)
+* Events requests support negation option (WS-2853)
+* Upgrade to Open Source Parent pom 17.0.0
+
 ### 1.26.0 (11 July 2023)
 * Upgrade to Open Source Parent Pom 15.0.0
 * The Semantics endpoints have a new option called `embeddingsMode` to select which model you want to use.  See the [release notes](https://support.rosette.com/hc/en-us/articles/360052674972-Rosette-Server-Release-Notes) for 1.26.0 for a more thorough description of the change.
