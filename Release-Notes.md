@@ -1,6 +1,13 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.29.0 (19 April 2024)
+* `/name-translation` can now, optionally, return a list of results.
+* Add support and example for `/record-similarity`
+* Add support for Indoc Coref Server for `/entities`
+* Website, logo, email address and other branding updates.
+* Library upgrades
+
 ### 1.28.0 (10 January 2024)
 * Add thread pool for supporting concurrent requests.  Includes an example to demonstrate usage.  (RCB-597)
 * Events requests support negation option (WS-2853)
