@@ -1,6 +1,19 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.30.0 (17 July 2024)
+* `FieldedAddress` and `FieldedDate` fields are expanded
+* Added info messages to `RecordSimilarityResponse` and `RecordSimilarityResult`
+* `RecordSimilarityProperties` supports sending `parameters` or `parameterUniverse`
+* `RecordSimilarityFieldInfo` now have a `scoreIfNull` field, to specify a value for when a field is missing in a record
+* Upgrade to Open Source Parent pom 19.0.0
+ 
+Breaking changes:
+* `Response` will deserialize fields to `UnknownField` objects
+* Changed error to be a list of String in `RecordSimilarityResult`
+* `FieldedAddress` no longer has an address field
+* `RecordFieldType` changed from an enum to a class with public static String values
+
 ### 1.29.0 (19 April 2024)
 * `/name-translation` can now, optionally, return a list of results.
 * Add support and example for `/record-similarity`
