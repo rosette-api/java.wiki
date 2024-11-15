@@ -1,6 +1,11 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.31.0 (15 November 2024)
+* Rebranding `Rosette` -> `Analytics`
+* Use new url and api key header.
+* New artifact, `rosette-api-all`, for resolving jar hell errors generated during ES plugin compilation.
+
 ### 1.30.0 (17 July 2024)
 * `FieldedAddress` and `FieldedDate` fields are expanded
 * Added info messages to `RecordSimilarityResponse` and `RecordSimilarityResult`
