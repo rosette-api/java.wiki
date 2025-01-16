@@ -1,6 +1,9 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.32.0 (15 January 2025)
+* Dependency updates
+
 ### 1.31.0 (15 November 2024)
 * Rebranding `Rosette` -> `Analytics`
 * Use new url and api key header.
