@@ -1,6 +1,9 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.34.0 (12 June 2025)
+* Dependency updates
+
 ### 1.33.0 (04 April 2025)
 * Deserialize extendedInformation into the NameTranslationResponse
 * Dependency updates
