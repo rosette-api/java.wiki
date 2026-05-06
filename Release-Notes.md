@@ -1,6 +1,10 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.37.0 (6 May 2026)
+* Java 25
+* Dependency updates
+
 ### 1.36.0 (16 December 2025)
 * Added support for `rni_string`, `rni_number`, `rni_boolean` field types for record similarity
 * Dependency updates
