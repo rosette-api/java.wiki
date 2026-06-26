@@ -1,6 +1,12 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.38.0 (26 June 2026)
+* Added `finalScore` to `RecordSimilarityExplainInfo`
+* Added `scoringMethod` to `RecordSimilarityFieldInfo`
+* Added `matchingFieldsBoostBias` to `RecordSimilarityProperties`
+* Dependency updates
+
 ### 1.37.0 (6 May 2026)
 * Java 25
 * Dependency updates
