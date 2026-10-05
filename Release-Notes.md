@@ -1,6 +1,13 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.39.0 (5 Oct 2026)
+* Record-similarity now allows a single field to contain multiple values.
+* Record-similarity now supports more flexible comparison scenarios of multiple field values. There's a new parameter comparisonMethod that controls how records are compared. If comparisonMethod is not specified, it continues to use the existing one-to-one behavior. 
+* Final score has been removed from RecordSimilarityExplainInfo
+* List of scoreAdjustments has been added to RecordSimilarityExplainInfo
+* Dependency updates
+
 ### 1.38.0 (26 June 2026)
 * Added `finalScore` to `RecordSimilarityExplainInfo`
 * Added `scoringMethod` to `RecordSimilarityFieldInfo`
